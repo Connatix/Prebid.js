@@ -60,6 +60,7 @@
   "inmobiBidAdapter",
   "apsBidAdapter",
   "msftBidAdapter",
+  "adfBidAdapter",
   "consentManagementTcf",
   "consentManagementUsp",
   "consentManagementGpp",
